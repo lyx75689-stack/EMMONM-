@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+backups/
+data/*.sqlite
+data/*.sqlite-*
+.tools/
+npm-debug.log*
+dist/.vite/
